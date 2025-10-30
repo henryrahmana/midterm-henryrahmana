@@ -1,7 +1,7 @@
 # Machine Vision Midterm Report
-**Name:** Henry Rahmana
-**NIM:** 4212301031
-**Class:** Mekatronika 5A Pagi
+**Name:** Henry Rahmana  
+**NIM:** 4212301031  
+**Class:** Mekatronika 5A Pagi  
 
 ---
 
@@ -61,3 +61,4 @@ Most misclassifications occur in **visually similar characters** such as:
 - *O ↔ Q*  
 
 - *C ↔ G*  
+
