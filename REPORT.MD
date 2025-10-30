@@ -1,12 +1,7 @@
-# Machine Vision Practicum Report  
-**Name:** Henry Rahmana  
-**NIM:** 4212301031  
-**Class:** Mekatronika 5A Pagi   
-
----
-
-## Project Title  
-**Handwritten Character Classification on EMNIST Letters Dataset using HOG Feature Extraction and SVM Classifier**
+# Machine Vision Midterm Report
+**Name:** Henry Rahmana
+**NIM:** 4212301031
+**Class:** Mekatronika 5A Pagi
 
 ---
 
@@ -64,4 +59,5 @@ The model achieved a **high accuracy of 86.5%** across 26 classes.
 Most misclassifications occur in **visually similar characters** such as:
 - *I ↔ L*  
 - *O ↔ Q*  
+
 - *C ↔ G*  
